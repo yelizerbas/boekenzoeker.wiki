@@ -2,11 +2,9 @@
 
 ## Design
 
-* [Ideas & Concepts](https://github.com/yelizerbas/boekenzoeker/wiki/Ideas-&-Concept)
-*
-*
-*
-*
+* Job Story
+* Wireframes
+* Design
 
 ## Feature
 
