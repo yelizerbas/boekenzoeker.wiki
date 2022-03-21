@@ -6,7 +6,7 @@
 * [Wireframes](https://github.com/yelizerbas/boekenzoeker/wiki/Wireframes)
 * [Ontwerp](https://github.com/yelizerbas/boekenzoeker/wiki/Design)
 
-## Feature
+## Features
 
 *
 *
