@@ -1,11 +1,9 @@
-Wij hebben vergeleken met elkaar welke standaarden iedereen gebruikt en hieruit besloten met welke standaarden wij zullen gaan werken.
+# Code Standaarden
 
-|               | Second Header |  First Header  | Second Header | Second Header | Second Header | Second Header |
-| ------------- | ------------- | -------------  | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell   | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell   | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell   | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell   | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell   | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+Codestandaarden zijn belangrijk bij het samenwerken in een team: je code blijft consistent en voor iedereen leesbaar. Voor dit project hebben wij codestandaarden voor HTML, CSS en JS opgesteld.
 
-In dit project houden wij ons aan de regels van ES6.
+## Javascript (JS)
+
+## CSS 
+
+## HTML
