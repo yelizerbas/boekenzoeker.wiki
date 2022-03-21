@@ -13,8 +13,8 @@
 *
 *
 
-## Cododing Standarts
-* [Coding Standarts](https://github.com/yelizerbas/boekenzoeker/wiki/Coding-standarts)
+## Code Standaarden
+* [Code Standaarden](https://github.com/yelizerbas/boekenzoeker/wiki/Coding-standarts)
 
 ## Technologie
 
