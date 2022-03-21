@@ -18,7 +18,6 @@
 
 ## Technologie
 
-*
-*
-*
-*
+* Database
+* Templating
+* NPM Packages
