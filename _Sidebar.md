@@ -2,9 +2,9 @@
 
 ## Design
 
-* Job Story
-* Wireframes
-* Design
+* [Job Story](https://github.com/yelizerbas/boekenzoeker/wiki/Job-Story)
+* [Wireframes](https://github.com/yelizerbas/boekenzoeker/wiki/Wireframes)
+* [Design](https://github.com/yelizerbas/boekenzoeker/wiki/Design)
 
 ## Feature
 
