@@ -13,7 +13,7 @@
 *
 *
 
-## Code Standarts
+## Cododing Standarts
 * [Coding Standarts](https://github.com/yelizerbas/boekenzoeker/wiki/Coding-standarts)
 
 ## Technologie
