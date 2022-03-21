@@ -18,6 +18,6 @@
 
 ## Technologie
 
-* Database
-* Templating
-* NPM Packages
+* [Database](https://github.com/yelizerbas/boekenzoeker/wiki/Database)
+* [Templating](https://github.com/yelizerbas/boekenzoeker/wiki/Templating)
+* [Packages](https://github.com/yelizerbas/boekenzoeker/wiki/Packages)
