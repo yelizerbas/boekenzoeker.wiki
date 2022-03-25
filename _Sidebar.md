@@ -16,7 +16,7 @@
 
 ## Code Standaarden
 * [Code Standaarden](https://github.com/yelizerbas/boekenzoeker/wiki/Coding-standarts)
-* [Modules]()
+* [Modules](https://github.com/yelizerbas/boekenzoeker/wiki/Modules)
 
 ## Technologie
 
