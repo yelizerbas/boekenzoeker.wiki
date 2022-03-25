@@ -16,18 +16,15 @@
 
  Home   |      Signup      |
 |----------|-------------|
-| | |
+| ![home](https://user-images.githubusercontent.com/98404201/160139377-3b22d925-8343-4e55-92c1-ba1bfd576b73.png) | ![signup](https://user-images.githubusercontent.com/98404201/160139411-daf7a5ea-d198-43c8-a371-c4fe1ef7a19b.png) |
 
  Login |      Account |
 |----------|-------------|
-| | |
+| ![login](https://user-images.githubusercontent.com/98404201/160139466-6a37889b-0271-4e09-8967-113a4f8ba749.png)| ![account](https://user-images.githubusercontent.com/98404201/160139498-8bc7ff32-bbab-4f40-9525-f931b6a1cfec.png) |
 
- Like |      Dislike |
+ Filter + Like |      Dislike |
 |----------|-------------|
-| | |
+| ![like](https://user-images.githubusercontent.com/98404201/160139542-ce32e5ad-65cd-4229-b15d-370cc426fa12.png) | ![dislike](https://user-images.githubusercontent.com/98404201/160139578-69b950d5-95d0-45f0-a26b-83aef9977ace.png) |
 
-| Filter |
-|--------|
-|        |
 
 # JS
