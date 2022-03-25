@@ -4,4 +4,8 @@
 
 Features include deflation and gzip
 
-`npm install compression`
+`$ npm install compression`
+
+## API
+
+`const compression = require('compression')`
