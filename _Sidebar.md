@@ -17,7 +17,7 @@
 ## Code Standaarden
 * [Code Standaarden](https://github.com/yelizerbas/boekenzoeker/wiki/Coding-standarts)
 * [Modules](https://github.com/yelizerbas/boekenzoeker/wiki/Modules)
-* [Performance & Optimisation]()
+* [Performance & Optimisation](https://github.com/yelizerbas/boekenzoeker/wiki/Performance-&-Optimisation)
 
 ## Technologie
 
