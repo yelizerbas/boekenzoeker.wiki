@@ -4,7 +4,7 @@
 
 * [Job Story](https://github.com/yelizerbas/boekenzoeker/wiki/Job-Story)
 * [Wireframes](https://github.com/yelizerbas/boekenzoeker/wiki/Wireframes)
-* [Ontwerp](https://github.com/yelizerbas/boekenzoeker/wiki/Design)
+* [Design & Styling](https://github.com/yelizerbas/boekenzoeker/wiki/Design)
 
 ## Features
 
