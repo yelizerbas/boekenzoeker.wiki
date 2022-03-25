@@ -13,6 +13,10 @@
 |----------|-------------|
 | ![Like/Dislike - BookBuddy](https://user-images.githubusercontent.com/43877754/159910932-b147ac1c-6c2e-4059-be1a-6bf66d0f898f.jpg) |  ![Likes - BookBuddy](https://user-images.githubusercontent.com/43877754/159910946-e187cb79-aaeb-432e-8e19-14a3042ed5c3.jpg) |
 
+| Filter |
+|----------|
+|  |
+
 
 
 
