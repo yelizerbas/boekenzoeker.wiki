@@ -5,7 +5,7 @@
 * [Job Story](https://github.com/yelizerbas/boekenzoeker/wiki/Job-Story)
 * [Wireframes](https://github.com/yelizerbas/boekenzoeker/wiki/Wireframes)
 * [Design & Styling](https://github.com/yelizerbas/boekenzoeker/wiki/Design-&-Styling)
-* [Modules]()
+
 
 ## Features
 
@@ -16,6 +16,7 @@
 
 ## Code Standaarden
 * [Code Standaarden](https://github.com/yelizerbas/boekenzoeker/wiki/Coding-standarts)
+* [Modules]()
 
 ## Technologie
 
