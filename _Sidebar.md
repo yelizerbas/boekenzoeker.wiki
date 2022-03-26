@@ -6,7 +6,6 @@
 * [Wireframes](https://github.com/yelizerbas/boekenzoeker/wiki/Wireframes)
 * [Design & Styling](https://github.com/yelizerbas/boekenzoeker/wiki/Design-&-Styling)
 
-
 ## Features
 
 *
@@ -24,3 +23,10 @@
 * [Database](https://github.com/yelizerbas/boekenzoeker/wiki/Database)
 * [Templating](https://github.com/yelizerbas/boekenzoeker/wiki/Templating)
 * [Packages](https://github.com/yelizerbas/boekenzoeker/wiki/Packages)
+
+## Onderzoek
+* [User Authentication met Passport (Ine)](https://github.com/yelizerbas/boekenzoeker/wiki/User-authentication-with-passport.js)
+* 
+* 
+* 
+* 
