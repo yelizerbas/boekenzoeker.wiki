@@ -26,7 +26,7 @@
 
 ## Onderzoek
 * [User Authentication met Passport (Ine)](https://github.com/yelizerbas/boekenzoeker/wiki/User-authentication-with-passport.js)
-* 
+* [Object modeling met mongoose](https://github.com/yelizerbas/boekenzoeker/wiki/Mongoose)
 * 
 * 
 * 
