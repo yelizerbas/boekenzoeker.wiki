@@ -120,9 +120,9 @@ Nu we weten hoe mongoose groot en deels werkt kunnen wij gaan proberen dit te ve
 _________
 bronnen:
 
-[MongoDB](https://www.mongodb.com/developer/article/mongoose-versus-nodejs-driver/#:~:text=Mongoose%20is%20a%20Node.,schema%20at%20the%20application%20layer.)
-[Free Code camp](https://www.freecodecamp.org/news/introduction-to-mongoose-for-mongodb-d2a7aa593c57/#:~:text=Mongoose%20is%20an%20Object%20Data,of%20those%20objects%20in%20MongoDB.&text=MongoDB%20is%20a%20schema%2Dless%20NoSQL%20document%20database.)
-[Mongoose](https://mongoosejs.com/)
+* [MongoDB](https://www.mongodb.com/developer/article/mongoose-versus-nodejs-driver/#:~:text=Mongoose%20is%20a%20Node.,schema%20at%20the%20application%20layer.)
+* [Free Code camp](https://www.freecodecamp.org/news/introduction-to-mongoose-for-mongodb-d2a7aa593c57/#:~:text=Mongoose%20is%20an%20Object%20Data,of%20those%20objects%20in%20MongoDB.&text=MongoDB%20is%20a%20schema%2Dless%20NoSQL%20document%20database.)
+* [Mongoose](https://mongoosejs.com/)
 
 
 
