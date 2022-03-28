@@ -27,6 +27,6 @@
 ## Onderzoek
 * [User Authentication met Passport (Ine)](https://github.com/yelizerbas/boekenzoeker/wiki/User-authentication-with-passport.js)
 * [Object modeling met mongoose (Yousri)](https://github.com/yelizerbas/boekenzoeker/wiki/Mongoose)
-* 
+* [Compress asstes that get send to the client (Olivier)](https://github.com/yelizerbas/boekenzoeker/wiki/Compress-assets-that-get-send-to-the-client-(Olivier))
 * 
 * 
