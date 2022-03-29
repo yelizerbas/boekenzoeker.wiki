@@ -1,4 +1,6 @@
 # Nodemailer
+<img src="https://user-images.githubusercontent.com/94406320/160550126-35c0cd75-ef33-401e-955f-41818139bbb9.png" width="450" height="250">
+
 
 ## Wat is nodemailer
 Nodemailer is een nodemodule waarmee je makkelijk automatisch mailtjes kunt sturen via de server. Denk bijvoorbeeld aan de mailtjes die je ontvangt als je een nieuwe account hebt aangemaakt, of een bestelling hebt geplaatst. Deze worden automatisch verzonden door middel van nodemailer, zodat je kunt communiceren met jouw gebruikers. 
@@ -129,6 +131,6 @@ main().catch(console.error);
 ```
 
 Bronnen:
-* https://nodemailer.com/smtp/
+* https://nodemailer.com/about/
 * https://www.freecodecamp.org/news/use-nodemailer-to-send-emails-from-your-node-js-server/
 
