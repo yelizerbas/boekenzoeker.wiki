@@ -1,5 +1,5 @@
 # Nodemailer
-<img src="https://user-images.githubusercontent.com/94406320/160550126-35c0cd75-ef33-401e-955f-41818139bbb9.png" width="450" height="250">
+<img src="https://user-images.githubusercontent.com/94406320/160550126-35c0cd75-ef33-401e-955f-41818139bbb9.png" width="450" height="450">
 
 
 ## Wat is nodemailer
