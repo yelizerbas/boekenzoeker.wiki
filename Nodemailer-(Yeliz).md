@@ -128,3 +128,7 @@ async function main() {
 main().catch(console.error);
 ```
 
+Bronnen:
+* https://nodemailer.com/smtp/
+* https://www.freecodecamp.org/news/use-nodemailer-to-send-emails-from-your-node-js-server/
+
