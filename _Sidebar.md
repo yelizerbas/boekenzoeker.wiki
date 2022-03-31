@@ -17,6 +17,7 @@
 * [Code Standaarden](https://github.com/yelizerbas/boekenzoeker/wiki/Coding-standarts)
 * [Modules](https://github.com/yelizerbas/boekenzoeker/wiki/Modules)
 * [Performance & Optimisation](https://github.com/yelizerbas/boekenzoeker/wiki/Performance-&-Optimisation)
+* [MVC](https://github.com/yelizerbas/boekenzoeker/wiki/MVC)
 
 ## Technologie
 
