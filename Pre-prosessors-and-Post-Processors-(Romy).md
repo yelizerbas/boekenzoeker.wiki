@@ -35,5 +35,12 @@ Wanneer je HTML schrijft, zie je dat er duidelijk gebruik gemaakt kan worden van
 
 Het is mogelijk om verschillende partial Sass files te creëren die kleine stukjes CSS bevatten die je weer in andere Sass bestanden kunt gebruiken. Zo kun je alles netjes houden en is het makkelijk om weer up te daten. Dit gebruik je ook in je Handlebars, het scheelt je heel veel onnodige copy pastes.
 
+### Modules
+
+Het is niet nodig om alle Sass in één bestand te schrijven. Door middel van de @use regel kun je het opsplitsen. Deze regel laadt een ander Sass bestand als een module.
+
+![image](https://user-images.githubusercontent.com/98404201/161283879-86056718-7e75-4543-92e8-b4e7757aafac.png)
+
+
 ## LESS
 
