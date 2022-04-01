@@ -19,6 +19,21 @@ Sass gebruikt `tab` in plaats van `{} en ;` om het formaat van het document te b
 
 ![image](https://user-images.githubusercontent.com/98404201/161269564-9ab7b9c6-95cb-4fde-beb7-d170f72454fc.png)
 
+### Variables
+
+Een variabele is een manier om informatie wat je opnieuw wilt gebruiken door je hele stylesheet heen op te slaan. Een paar voorbeelden zijn kleuren en fonts, maar bijna alle CSS values zijn mogelijk. Sass gebruikt hiervoor een `$` symbool, zoals in het volgende voorbeeld.
+`$primary-color: #000000
+color: $primary-color`
+
+### Nesting
+
+Wanneer je HTML schrijft, zie je dat er duidelijk gebruik gemaakt kan worden van nesting. CSS heeft dit niet. Met Sass kun je dit wel doen, de CSS selectors worden dan hetzelfde weergeven als de visuele hiërarchie gebruikt door HTML.
+
+![image](https://user-images.githubusercontent.com/98404201/161283079-b630cdc9-aedb-48ac-b586-13b7f539744e.png)
+
+### Partials
+
+Het is mogelijk om verschillende partial Sass files te creëren die kleine stukjes CSS bevatten die je weer in andere Sass bestanden kunt gebruiken. Zo kun je alles netjes houden en is het makkelijk om weer up te daten. Dit gebruik je ook in je Handlebars, het scheelt je heel veel onnodige copy pastes.
 
 ## LESS
 
