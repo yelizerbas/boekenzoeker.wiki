@@ -5,3 +5,9 @@
 
 Een CSS Pre-processor zorgt ervoor dat je CSS er wat netter uitziet, meer dynamisch en georganiseerd. Een paar verschillende zijn Sass en LESS.
 
+## Sass
+
+Sass is een Stylesheet taal wat samengesteld is voor CSS. Met Sass kun je variabelen, nested rules, functies en nog veel meer met CSS syntax schrijven. Ook zorgt het ervoor dat je CSS goed georganiseerd is en het maakt het mogelijk dat verschillende designs in projecten op andere dingen te gebruiken.
+
+## LESS
+
