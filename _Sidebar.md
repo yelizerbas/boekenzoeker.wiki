@@ -33,6 +33,6 @@
 * [Pre-prosessors and Post processors (Romy)](https://github.com/yelizerbas/boekenzoeker/wiki/Pre-prosessors-and-Post-Processors-(Romy))
 
 ## Teamwork
-*
-*
-*
+*[Concept]()
+*[Code standaarden](https://github.com/yelizerbas/boekenzoeker/wiki/Code-standards)
+*[Rol verdeling]()
