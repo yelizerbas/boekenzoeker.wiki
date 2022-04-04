@@ -9,4 +9,4 @@ Voordat wij beginnen met het project hebben wij eerst even met elkaar gekeken wi
 |Yeliz | Mongodb  | ES6 | Handlebars | n.v.t | Beautify | n.v.t | VScode | MIT|
 |**Conclusie** | **Mongodb**  | **ES6** | **Handlebars** | **ESlint** | **Beautify** | **Emojis** | **VScode** | **MIT** |
 
-Voor meer informatie over code standaarden verwijs ik je door naar: https://github.com/yelizerbas/boekenzoeker/wiki/Coding-standarts
+Voor meer informatie over code standaarden verwijs ik je door naar onze pagina over [Coding Standards](https://github.com/yelizerbas/boekenzoeker/wiki/Coding-standarts)
