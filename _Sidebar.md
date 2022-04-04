@@ -1,17 +1,15 @@
 # Navigatie
 
 ## Design
-
 * [Job Story](https://github.com/yelizerbas/boekenzoeker/wiki/Job-Story)
 * [Wireframes](https://github.com/yelizerbas/boekenzoeker/wiki/Wireframes)
 * [Design & Styling](https://github.com/yelizerbas/boekenzoeker/wiki/Design-&-Styling)
 
 ## Features
-
-*
-*
-*
-*
+* [Registreren en inloggen](https://github.com/yelizerbas/boekenzoeker/wiki/Registreren-en-inloggen)
+* [Account](https://github.com/yelizerbas/boekenzoeker/wiki/Account)
+* [Filteren](https://github.com/yelizerbas/boekenzoeker/wiki/Filteren)
+* [Matchen](https://github.com/yelizerbas/boekenzoeker/wiki/Matchen)
 
 ## Code Standaarden
 * [Code Standaarden](https://github.com/yelizerbas/boekenzoeker/wiki/Coding-standarts)
@@ -20,7 +18,6 @@
 * [MVC](https://github.com/yelizerbas/boekenzoeker/wiki/MVC)
 
 ## Technologie
-
 * [Database](https://github.com/yelizerbas/boekenzoeker/wiki/Database)
 * [Templating](https://github.com/yelizerbas/boekenzoeker/wiki/Templating)
 * [Packages](https://github.com/yelizerbas/boekenzoeker/wiki/Packages)
