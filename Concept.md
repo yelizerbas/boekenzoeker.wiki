@@ -1,1 +1,5 @@
-#Concept
+# Waarom hebben wij voor dit concept gekozen?
+
+We hadden natuurlijk erg veel keuze: **oppassers**, **kleding**, **games**, **gym** en **boeken**. Alles leek ons best leuk om uit te werken tot een werkende applicatie. De reden dat wij voor de boekenzoeker hebben gekozen is, omdat dit concept al een super goede huisstijl heeft. Het ziet er erg mooi uit. We kunnen hier goed op verder bouwen. We werden hier erg enthousiast van en begonnen al gelijk met ideeën over waar we op konden filteren etc. Dus hebben we automatisch de boekenzoeker gekozen. Het originele concept van Ine hebben wij wel een beetje aangepast. Het originele idee was om mensen bij elkaar te brengen die lezen leuk vinden, maar dit hebben wij veranderd naar boeken. Zo past het ook beter bij de swipe en like functie. 
+
+<img width="1435" alt="Schermafbeelding 2022-04-04 om 13 35 13" src="https://user-images.githubusercontent.com/94406320/161535586-c5f60224-467e-4cd0-9132-59d833a7e6b9.png">
