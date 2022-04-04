@@ -62,6 +62,19 @@ nodemailer.createTransport({
 });
 ```
 
+### Gmail
+Ook kan het zonder een SMTP, je kan het namelijk ook doen met Gmail. Je verbind dan jouw eigen gmail door jouw wachtwoord in te voeren. ZO krijgt het toegang tot jouw mailadres. De berichten worden dan verzonden naar de gebruikers via dat mailadres. Dat ziet er zo uit:
+
+```
+const transporter = nodemailer.createTransport({
+  service: 'gmail',
+  auth: {
+    user: 'sender@server.com',
+    pass: 'password'
+  }
+});
+```
+
 ### Bericht opties
 Nu kun je echt beginnen. Je kunt het mailtje maken zoals jij wilt. Je kunt allerlei dingen aangeven, dit is een klein lijstje van de standaarddingen in een mail:
 *	from – Het e-mailadres van de afzender.
