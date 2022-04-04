@@ -10,5 +10,9 @@ Wanneer een gebruiker nieuw is bij de boekenzoeker kan hij zij zich registreren,
 * Herhaal wachtwoord
 Wanneer een van deze gegevens niet is ingevuld krijgt de gebruiker een foutmelding, dit geld ook wanneer het e-mailadres dat is ingevuld al geregistreerd is.
 
+![Signup - BookBuddy](https://user-images.githubusercontent.com/43877754/159910893-28c698e0-89b5-4aef-ac59-de311d12abf7.jpg)
+
 ## Login
 Voor het inloggen heeft de gebruiker een account nodig, wanneer deze is aangemaakt kan de gebruiker met het gegeven e-mailadres en wachtwoord inloggen.
+
+![Login - BookBuddy](https://user-images.githubusercontent.com/43877754/159910837-723e8fc5-27b5-4fe6-baff-78c1476def45.jpg)
