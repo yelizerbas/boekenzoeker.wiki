@@ -9,7 +9,7 @@
 * [Registreren en inloggen](https://github.com/yelizerbas/boekenzoeker/wiki/Registreren-en-inloggen)
 * [Account](https://github.com/yelizerbas/boekenzoeker/wiki/Account)
 * [Filteren](https://github.com/yelizerbas/boekenzoeker/wiki/Filteren)
-* [Matchen](https://github.com/yelizerbas/boekenzoeker/wiki/Matchen)
+* [Liken](https://github.com/yelizerbas/boekenzoeker/wiki/Matchen)
 
 ## Code Standaarden
 * [Code Standaarden](https://github.com/yelizerbas/boekenzoeker/wiki/Coding-standarts)
