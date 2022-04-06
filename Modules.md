@@ -25,6 +25,3 @@
  Filter + Like |      Dislike |
 |----------|-------------|
 | ![like](https://user-images.githubusercontent.com/98404201/160139542-ce32e5ad-65cd-4229-b15d-370cc426fa12.png) | ![dislike](https://user-images.githubusercontent.com/98404201/160139578-69b950d5-95d0-45f0-a26b-83aef9977ace.png) |
-
-
-# JS
