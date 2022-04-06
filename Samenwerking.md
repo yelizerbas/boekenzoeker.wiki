@@ -10,6 +10,9 @@ Ik had in de eerste week van het samenwerken mijn feature ook nog niet af waardo
 ## Romy
 
 ## Yeliz
+Ik vond de samenwerking en super fijn verlopen. In het begin was het even wennen, omdat iedereen bezig was geweest met zijn/haar eigen project. We hebben zeker wat merge conflicts meegemaakt. Maar dat is gelukkig goed gekomen. We hebben samen heel goed gecommuniceerd als iets niet lukte. We hebben daarom snel kunnen bijspringen bij elkaar. We hebben vooral gewerkt met Projects op Github. Hier hebben we aangegeven wie wat ging doen. Iedereen heeft ook echt wat gedaan aan het project dus we hebben niet het probleem gehad dat iemand minder deed dan de ander. 
+
+Alles wat met het account te maken heeft werkt helemaal. Daar hebben Yousri en Ine vooral samen aan gewerkt, omdat ze beiden de zelfde feuture hadden. Ik had filteren, dus ben ik daar mee bezig geweest. Ik had op een gegeven moment wel wat moeite met het omschakelen naar mongoose, want daarvoor gebruikten we mondodb. Maar hier heb ik hulp bij gekregen van mijn team, en kon ik ook weer verder. Het swipen ging wat stroever. Ik heb geprobeerd om er naar te kijken, maar het is best lastig om een hele andere feature werkend te krijgen als je net aan snapt hoe jouw eigen feature werkt. Al met al ben ik erg blij met onze eindoplevering en samenwerking. Ik hoop in de toekomst meer van dit soort makkelijke samenwerkingen mee te maken :)
 
 ## Yousri
 
