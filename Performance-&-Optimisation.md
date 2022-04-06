@@ -2,7 +2,8 @@
 
 ## Node.js compression middleware
 
-Features include deflation and gzip
+Features include deflation and gzip.
+Compression middleware zorgt ervoor dat het aantal data wat gedownload moet worden van een website of app veel kleiner wordt. Zo runt alles veel beter wanneer de gebruiker de site bezoekt.
 
 `$ npm install compression`
 
