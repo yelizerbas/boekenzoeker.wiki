@@ -40,6 +40,8 @@ Het is niet nodig om alle Sass in één bestand te schrijven. Door middel van de
 
 ![image](https://user-images.githubusercontent.com/98404201/161283879-86056718-7e75-4543-92e8-b4e7757aafac.png)
 
+## Installatie
 
-## LESS
+Nu we weten wat de voordelen van Sass zijn, kun je het gaan toepassen in je project. Hoe doe je dit nou precies?
+
 
