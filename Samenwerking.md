@@ -16,6 +16,12 @@ Alles wat met het account te maken heeft werkt helemaal. Daar hebben Yousri en I
 
 ## Yousri
 
+Het samenwerken verliep goed en fijn! De communicatie was goed en iedereen deed zijn/haar werk. Veel dingen hebben we ook samen kunnen oplossen wanneer de een iets niet wist kon de ander helpen. We hebben gebruik gemaakt van Projects op github en dit werkte heel fijn omdat je ook makkelijk kon zien wie wat ging doen en of het al af was. We hebben allemaal hard gewerkt aan dit project en zijn er ook blij mee.
+
+Het samenvoegen van de login/signup van Ine en mij verliep goed. We hadden samen de zelfde feature alleen had Ine wat meer gegevens om een account aan te maken dus hebben we dat samen gevoegd. Yeliz ging bezig met het Filteren maar door de switch van mongoose liep ze even vast hier hebben we met zijn alle naar gekeken en opgelost zodat zij hier uit eindelijk mee verder kon! Romy ging zich focussen om het liken toe te voegen in onze applicatie. Dit was een lastige opgaven en ook hier hebben we weer als team allemaal naar gekeken stapje voor stapje kwamen we ook ergens maar omdat geen van ons alles deze feature had werden we niet veel wijzer. Ik ben blij met het eindresultaat tot nu toe en vond het een top samenwerking! 
+
+
+
 ## Wie heeft wat gedaan met backend
 In dit document kun je zien wie wat heeft gedaan voor backend:
 [Backend commits](https://docs.google.com/spreadsheets/d/1ys-T7nGeNf2fsrn-MNHNyPft9x-FOWLRCZjdsRplB0Q/edit#gid=0)
