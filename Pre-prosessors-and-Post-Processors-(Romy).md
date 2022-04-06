@@ -43,5 +43,14 @@ Het is niet nodig om alle Sass in één bestand te schrijven. Door middel van de
 ## Installatie
 
 Nu we weten wat de voordelen van Sass zijn, kun je het gaan toepassen in je project. Hoe doe je dit nou precies?
+Je kunt Sass installeren via je browser, of de command line. Het snelste is via de command line. Wij gebruiken Node.JS en runnen daarom `npm install -g sass`.  Om te checken of het goed geïnstalleerd is, run je daarna `sass --version`. Voor meer info run je `sass --help`.
+Wanneer de installatie gelukt is, kun je de `.css` bestanden die je al hebt compilen naar `.cscc`
+Een voorbeeld hiervan is:
+`sass source/stylesheets/index.scss build/stylesheets/index.css`
 
+Met een `style.scss` bestandje kun je verschillende scss bestanden importeren. Voor ons project hebben wij voor alle verschillende pagina's een `.scss` bestand gemaakt. Door de `body` in de bestanden in je templating engine een id te geven, kun je in je `scss` files aangeven dat het om een `#id` gaat en er vervolgens in editen zoals hierboven is besproken.
+
+Om ervoor te zorgen dat je localhost zichzelf kan blijven updaten wanneer je de styling aanpast, kun je nog een command runnen, zoals wij gebruikten:
+`public/scss/style.scss public/css/styledev.css`
+Als je zorgt dat de server aan blijft staan hoef je hem alleen maar te refreshen wanneer je een `.scss` pagina opslaat!
 
