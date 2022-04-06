@@ -1,7 +1,10 @@
 # Afspraken
 
 Om onze teamwork goed te laten verlopen zijn er een aantal afspraken die wij van te voren hebben gemaakt. Hier hebben wij ons gedurende het project aan gehouden. 
-## Projecten
+
+## Projects
+We moeten natuurlijk goed kunnen communiceren met elkaar, we moeten goed kunnen aangeven wat we nog moeten doen en wat al klaar is. Daarvoor gaan we gebruik maken van Projects. Projects is een werkruimte waar je "kaartjes" kan aanmaken. Op deze kaarten kun je schrijven wat je moet doen. Die kun je vervolgens slepen naar "in progress" of "done". Zo kan je in een oogopslag zien hoe ver je er voor staat. Dit vonden wij een slimme mannier om mee te werk gedaan, want we hebben eerder met Trello gewerkt. Het werkt precies het zelfde. Dit vonden wij allemaal een fijne manier van werken, dus hebben wij daar ook voor gekozen voor dit project.
+
 ## Commit messages
 Het is belangrijk dat wij goed snappen wat er nou is gebeurd met de code als het gecommit werd. Daarom hebben wij er voor gekozen om dit te doen met gitmoji. We kiezen dan een van de onderstaande emojis. De emojis geven weer wat er is gebeurd met de code, en er achter typen we een kort berichtje om duidelijker te maken wat we hebben gedaan.
 
