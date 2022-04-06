@@ -1,7 +1,6 @@
 # Pre-processors
-| Sass |
-|----------|
-| ![sass](https://user-images.githubusercontent.com/98404201/161250281-28c8c477-5348-440a-9099-65e5111b52e3.png) |
+
+![sass](https://user-images.githubusercontent.com/98404201/161250281-28c8c477-5348-440a-9099-65e5111b52e3.png)
 
 Naarmate je CSS bestand groter, uitgebreider en onoverzichtelijker wordt, is het mogelijk om een Pre-processor te installeren en te gebruiken. Een pre-processor kan hiermee helpen. Deze zorgt ervoor dat je CSS er netter uitziet, het meer dynamisch is en georganiseerd wordt.
 
